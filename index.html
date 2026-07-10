@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yuva | Portfolio</title>
+    <meta name="description" content="Portfolio of Yuva, a passionate developer.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">Yuva Yoganandha Raja M</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="theme-toggle" id="theme-toggle">
+            <i class="fas fa-moon"></i>
+        </div>
+        <div class="hamburger">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="greeting">Hello, I'm</span>
+            <h1 class="name">Yuva Yoganandha Raja M</h1>
+            <h2 class="role">Software Developer</h2>
+            <p class="bio">Building digital experiences with code and creativity.</p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn primary">View Work</a>
+                <a href="#contact" class="btn secondary">Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <img src="yuva.jpeg" alt="Yuva Yoganandha Raja M" class="blob">
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I am a passionate developer who loves to create beautiful and functional websites. I enjoy
+                        solving complex problems and learning new technologies.</p>
+                    <p>With a strong foundation in web development, I strive to build applications that provide
+                        excellent user experiences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML5</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS3</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-react"></i>
+                    <h3>React</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-git-alt"></i>
+                    <h3>Git</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-terminal"></i>
+                    <h3>Command Line</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-node-js"></i>
+                    <h3>Express.js</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-python"></i>
+                    <h3>Python</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-java"></i>
+                    <h3>Java</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Spring Boot</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-database"></i>
+                    <h3>SQL</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-server"></i>
+                    <h3>MongoDB</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="greenlink.png" alt="Project One">
+                    </div>
+                    <div class="project-info">
+                        <h3>GreenLink</h3>
+                        <p>GreenLink is a gamified sustainability platform where users earn points by completing real-world eco challenges and tracking their environmental impact.
+                            It combines learning, competition, and an AI assistant to promote sustainable living through an engaging digital experience.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/yuvayoga/GreenLink.git" class="btn-small"><i
+                                    class="fab fa-github"></i> Code</a>
+                            <a href="https://green-link-seven.vercel.app/" class="btn-small"><i
+                                    class="fas fa-external-link-alt"></i> Live</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="googlemesh.png" alt="Google Mesh">
+                    </div>
+                    <div class="project-info">
+                        <h3>Google Mesh</h3>
+                        <p>An offline emergency response system designed for environments with zero internet connectivity. It features a PWA mobile app for broadcasting SOS signals via a simulated mesh network, and a Responder Base Station dashboard that utilizes Gemini 1.5 Flash AI to automatically triage and prioritize incoming distress calls.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/yuvayoga/Google-Mesh.git" class="btn-small"><i
+                                    class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="devmentor.png" alt="DevMentor AI">
+                    </div>
+                    <div class="project-info">
+                        <h3>DevMentor AI</h3>
+                        <p>An AI-powered code review platform that acts as an automated Senior Software Engineer. It analyzes codebases via GitHub URL or ZIP upload, runs ESLint, npm audit, and performance checks, then uses Groq/Ollama LLMs to deliver mentorship feedback and auto-generated READMEs.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/yuvayoga/DevMonitorAI.git" class="btn-small"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-text">I'm currently open to new opportunities. Whether you have a question or just want to
+                say hi, I'll try my best to get back to you!</p>
+            <a href="mailto:yuvayoga2468@gmail.com" class="btn primary">Say Hello</a>
+            <div class="social-links">
+                <a href="https://github.com/yuvayoga"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/yuva-yoganandha-raja-m-947a48294?originalSubdomain=in"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Yuva. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
